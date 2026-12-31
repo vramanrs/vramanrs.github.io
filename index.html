@@ -1,247 +1,88 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Venkata Raman Portfolio</title>
-    <link rel="stylesheet" href = "style.css">
-    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js" ></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"/>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Raman Rayaprolu | IIIT Hyderabad</title>
+  <meta name="description" content="Raman Rayaprolu is a master’s student at CVIT, IIIT Hyderabad, working on video understanding and multimodal learning.">
+  <script src="assets/theme.js"></script>
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
-<body>
-    <div class="scroll-up-btn">
-        <i class="fas fa-angle-up"></i>
-    </div>
-    <nav class="navbar">
-        <div class="max-width">
-            <div class="logo"><a href="#">Welcome</a></div>
-            <ul class="menu">
-                <li><a href="#home" class="menu-btn">Home</a></li>
-                <li><a href="#about" class="menu-btn">About</a></li>
-                <li><a href="#services" class="menu-btn">Education</a></li>
-                <li><a href="#skills" class="menu-btn">Skills</a></li>
-                <li><a href="#teams" class="menu-btn">Projects</a></li>
-                <li><a href="#contact" class="menu-btn">Contact</a></li>
-            </ul>
-            <div class="menu-btn">
-                <i class="fas fa-bars"></i>
-            </div>
-        </div>
+<body id="about">
+  <header class="topbar">
+    <nav class="container" aria-label="Main">
+      <a href="#about" aria-current="page">About</a>
+      <a href="assets/Raman_Rayaprolu_CV.pdf" type="application/pdf" target="_blank" rel="noopener" aria-label="CV (PDF, opens in a new tab)">CV</a>
+      <button id="theme-toggle" type="button" hidden>
+        <svg aria-hidden="true" width="16" height="16" fill="currentColor" class="bi bi-moon-fill" viewBox="0 0 16 16">
+          <path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278"/>
+        </svg>
+        <svg aria-hidden="true" width="16" height="16" fill="currentColor" class="bi bi-sun-fill" viewBox="0 0 16 16">
+          <path d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708"/>
+        </svg>
+      </button>
     </nav>
-    <!-- home section starts -->
-    <section class="home" id="home">
-        <div class="max-width">
-            <div class="home-content">
-                <div class="text-1">Hello, my name is</div>
-                <div class="text-2">Venkata Raman</div>
-                <div class="text-3">and I'm a <span class="typing"></span> </div>
-                <a href="#about">Know about me</a>
-            </div>
-        </div>
-        
+  </header>
+
+  <main class="container">
+    <h1>Raman Rayaprolu</h1>
+    <p class="affiliation"><a href="https://cvit.iiit.ac.in/">CVIT</a>, <a href="https://www.iiit.ac.in/">IIIT Hyderabad</a></p>
+
+    <div class="profile">
+      <img src="images/raman.png" alt="Raman Rayaprolu" width="800" height="800">
+      <div class="bio">
+        <p>I’m a master’s student at the Center for Visual Information Technology (CVIT), IIIT Hyderabad, advised by <a href="https://makarandtapaswi.github.io/">Prof.&nbsp;Makarand Tapaswi</a>.</p>
+        <p>My research focuses on video understanding and multimodal learning, with an emphasis on visual representation learning and spatiotemporal reasoning.</p>
+        <p>My broader interests include mechanistic interpretability and model verifiability. I’m particularly interested in how training shapes a model’s internal representations and how we can make models more interpretable and reliable by design.</p>
+      </div>
+    </div>
+
+    <section aria-labelledby="news">
+      <h2 id="news">News</h2>
+      <ul class="news-list">
+        <li>
+          <time datetime="2026-12">December 2026</time>
+          <p>Our paper <a href="https://openreview.net/forum?id=YfvajdQPn0">When Does Pooling Help Predict AI Correctness?</a> was accepted as a poster at the <a href="https://measurementdb.org/competition">NeurIPS 2026 PAIEC Workshop</a>.</p>
+        </li>
+        <li>
+          <time datetime="2026-10">October 2026</time>
+          <p>The <a href="https://indoml.in/datathon/">IndoML 2026 Datathon</a> selected our work on removing noise from speech in Indian languages for a poster presentation.</p>
+        </li>
+      </ul>
     </section>
 
-    <!-- about section start -->
-    <section class="about" id="about">
-        <div class="max-width">
-            <h2 class="title">About me</h2>
-            <div class="about-content">
-              <div class="column left">
-                  <img src="images/p1.png" alt="">
-              </div>
-              <div class="column right">
-                  <div class="text">
-                      I'm Venkata Raman and I'm a <span class="typing-2">Developer</span>
-                  </div>
-                  <p>I am a final year undergraduate student at Andhra University College of Engineering, majoring in Computer Science. In my previous internship, I worked on React Native mobile application. I am adept at problem solving and I am also into web development. Presently, I am exploring new frameworks and I believe in things called teamwork and information sharing. </p>
-                  <a href="https://www.linkedin.com/in/venkata-raman">LinkedIn</a>
-              </div>
-              
-            </div>
-        </div>
-    </section>
+    <address aria-label="Contact and profiles">
+      <div class="contact-links">
+        <a href="mailto:vraman.rs@gmail.com" aria-label="Email Raman" title="Email">
+          <svg aria-hidden="true" width="16" height="16" fill="currentColor" class="bi bi-envelope-fill" viewBox="0 0 16 16">
+            <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z"/>
+          </svg>
+        </a>
+        <a href="https://scholar.google.com/citations?user=5Q5N_nIAAAAJ&amp;hl=en" aria-label="Google Scholar" title="Google Scholar">
+          <svg aria-hidden="true" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/>
+          </svg>
+        </a>
+        <a href="https://github.com/vramanrs" aria-label="GitHub" title="GitHub">
+          <svg aria-hidden="true" width="16" height="16" fill="currentColor" class="bi bi-github" viewBox="0 0 16 16">
+            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/vramanrs/" aria-label="LinkedIn" title="LinkedIn">
+          <svg aria-hidden="true" width="16" height="16" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16">
+            <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/>
+          </svg>
+        </a>
+      </div>
+    </address>
+  </main>
 
-    <!-- education section start -->
-    <section class="services" id="services">
-        <div class="max-width">
-            <h2 class="title">My Education</h2>
-            <div class="serv-content">
-
-              <div class="card">
-                  <div class="box">
-                    <i class="fas fa-graduation-cap"></i>
-                    <div class="text">College</div>
-                    <p>Andhra University College of Engineering</p>
-                    <p>B.Tech(2018-2022)</p>
-                    <p>Stream: Computer Science</p>
-                    <p>CGPA: 8.26/10</p>
-                  </div>
-              </div>
-
-              <div class="card">
-                <div class="box">
-                    <i class="fas fa-book-reader"></i>
-                  <div class="text">Class XII</div>
-                  <p>Stream: Science(MPC)</p>
-                  <p>Passing Year: 2018</p>
-                  <p>Percentage: 96.3</p>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="box">
-                    <i class="fas fa-book-open"></i>
-                  <div class="text">Class X</div>
-                  <p>Stream: Science</p>
-                  <p>Passing year: 2016</p>
-                  <p>GPA: 9.8/10</p>
-                </div>
-            </div>
-              
-            </div>
-        </div>   
-    </section>
-
-    <!-- skills section start -->
-    <section class="skills" id="skills">
-        <div class="max-width">
-            <h2 class="title">My Skills</h2>
-            <div class="skills-content">
-                <div class="column left">
-                    <div class="text">
-                        My creative skills & experiences.
-                    </div>
-                    <p>Hey everyone!!! I am a computer science undergrad at AUCE. Being from a tech background, I am curious about programming, problem solving using data structures and algorithms and development. I am also a full stack developer and I am inquisitive about learning new tech. You can check out my projects at GitHub .</p>
-                    <a href="https://github.com/vramanrs">vramanrs</a>
-                </div>
-                <div class="column right">
-                    <div class="bars">
-                        <div class="info">
-                            <!-- <span>HTML</span>
-                            <span>90%</span> -->
-                            <span>  → Web Development</span>
-                        </div>
-                    </div>
-                    <div class="bars">
-                        <div class="info">
-                            <!-- <span>CSS</span>
-                            <span>60%</span> -->
-                            <span>  → Python</span>
-                        </div>
-                    </div>
-                    <div class="bars">
-                        <div class="info">
-                            <!-- <span> Javascript </span>
-                            <span>80%</span> -->
-                            <span>  → Data structures and algorithms</span>
-                        </div>
-                    </div>
-                    <div class="bars">
-                        <div class="info">
-                            <!-- <span> PHP </span>
-                            <span>70%</span> -->
-                            <span>  → C/C++</span>
-                        </div>
-                    </div>
-                    <!-- <div class="bars">
-                        <div class="info">
-                            <span> MySQL </span>
-                            <span>60%</span>
-                        </div>
-                    </div> -->
-                </div>
-            </div>           
-        </div>
-    </section>
-    <!-- Achievements section start -->
-    <section class="teams" id="teams">
-        <div class="max-width">
-            <h2 class="title">My Projects</h2>
-            <div class="carousel owl-carousel">
-                <div class="card">
-                    <div class="box">
-                        <img src="images/pic1.png" alt="">
-                    <!-- <div class="text">Someone name</div>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo?</p> -->
-                    </div>
-                </div>
-                <div class="card">
-                    <div class="box">
-                        <img src="images/pic2.png" alt="">
-                    <!-- <div class="text">Someone name</div>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo?</p> -->
-                    </div>
-                </div>
-                <div class="card">
-                    <div class="box">
-                        <img src="images/pic3.png" alt="">
-                    <!-- <div class="text">Someone name</div>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo?</p> -->
-                    </div>
-                </div>
-                <div class="card">
-                    <div class="box">
-                        <img src="images/pic4.png" alt="">
-                    <!-- <div class="text">Someone name</div>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo?</p> -->
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!--contact section starts-->
-         <!-- <section class="contact" id="contact">
-            <div class="max-width">
-                <h2 class="title">Links</h2>
-                <div class="contact-content">
-                    <div class="column left">
-                        <div class="text">Get in touch</div>
-                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nisi ab itaque, consectetur expedita ullam alias atque? Nemo minima asperiores ad.</p>
-                        <div class="icons">
-                            <div class="row">
-                                <i class="fas fa-user"></i>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section> -->
-        <section class="contact" id="contact">
-            <div class="max-width">
-                <h2 class="title" style="color:#222">
-                    Links</h2>
-                <div class="row">
-                    <div class="various col-lg-3 col-md-4 col-sm-6">
-                        <a href="https://github.com/vramanrs"target="_blank"  style="color:#222;"><i class="fab fa-github" style="color:#222;"></i>GitHub
-                            </a>
-                    </div>
-                    <div class="various col-lg-3 col-md-4 col-sm-6">
-                        <a href="https://www.linkedin.com/in/venkata-raman" target="_blank" style="color:#222;"><i class="fab fa-linkedin" style="color:#222;"></i>LinkedIn</a>
-                    </div>
-                    <div class="various col-lg-3 col-md-4 col-sm-6">
-                        <a href="https://auth.geeksforgeeks.org/user/vramanrs/practice" target="_blank" style="color:#222;"><i
-                                class="fab fa-css3-alt"></i>GeeksforGeeks</a>
-                    </div>
-                    <div class="various col-lg-3 col-md-4 col-sm-6">
-                        <a href="https://www.hackerrank.com/rsvr000" target="_blank" style="color:#222;"><i class="fab fa-hackerrank"></i>HackerRank</a>
-                    </div>
-    
-                </div>
-            </div>
-            </div>
-        </section>
-        <!--footer section start-->
-        <footer>
-            <span>Created By <a href="#">Venkata Raman</a> | <span class="far fa-copyright"></span>2022 All rights reserved</span>
-        </footer>
-
-    <script src="script.js"></script>
-
+  <footer>
+    <p class="container">
+      © Copyright 2026 Raman Rayaprolu.
+      Inspired by the <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme for <a href="https://jekyllrb.com/">Jekyll</a>.
+      Built for <a href="https://pages.github.com/">GitHub Pages</a>.
+    </p>
+  </footer>
 </body>
 </html>
