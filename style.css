@@ -76,7 +76,6 @@ nav a, button, .contact-links a {
 }
 
 nav a { font-weight: 400; }
-nav a[aria-current] { color: var(--link); font-weight: 500; }
 nav a:hover, button:hover, .contact-links a:hover { color: var(--link); }
 button {
   padding: 0;
